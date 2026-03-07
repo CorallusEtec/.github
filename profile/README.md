@@ -2,6 +2,9 @@
 
 Organização criada para realização do TCC do Curso Técnico em Desenvolvimneto de Sistemas na ETEC de Guaianazes
 
+## Guia para Desenvolvedores
+Guia de apoio para Equipe de desenvolvedores: [Guia](https://github.com/CorallusEtec/.github/blob/main/profile/DEV.md)
+
 <!--
 
 **Here are some ideas to get you started:**
