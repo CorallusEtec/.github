@@ -55,6 +55,19 @@ git pull origin main
 ```
 Este comando atualizará o seu projeto com os arquivos que estão no repositório do Github. Em seguida criaremos as branchs para desenvolvermos a nossa tarefa.
 
+### Organização de branchs
+<img width="1489" height="829" alt="git flow adaptado" src="https://github.com/user-attachments/assets/83d27c27-107a-412d-acf9-8484e30c9c83" />
+
+Baseando-se nesse fluxo, vamos seguir essa estrutura para todos os repositórios
+Tipos de branchs
+- `main`: Branch final que será usada na apresentação das prévias, (produção)
+- Branchs com prefixo `hotfix/`: servem pra corrigir falhas que subiram para a main.
+- `develop`: Branch que vai agregar todas as funcionalidades do sistema e onde serão feitos os testes e correções antes de mandar pra produção.
+- Branchs com prefixo `fix/`: Servem para corrigir erros que subiram para a branch `develop`.
+- Branchs com prefixo `feature/`: Todas as funcionalidades que forem criadas devem ser criadas a partir da branch `develop` com esse prefixo. Depois
+  realizar o pull request para a `develop` novamente.
+
+#### Exemplos:
 * Para resolver uma tarefa, use a seguinte notação
 ```bash
 git checkout -b feature/nome-da-sua-branch
@@ -72,7 +85,7 @@ git commit -m "nome-do-commit"
 git push origin nome-da-sua-branch
 ```
 Com isso, seu código foi salvo no repositório remoto (salvo na 'nuven').
-Quando **toda** a tarefa foi finalizada é necessário fazer um pull request para juntar a sua parte com a branch `main`. Para isso, você deve ir à página do repositório no Github e criar um pull request da sua branch para a main
+Quando **toda** a tarefa foi finalizada é necessário fazer um pull request para juntar a sua parte com a branch `develop`. Para isso, você deve ir à página do repositório no Github e criar um pull request da sua branch para a develop
 
 **Aviso: Apenas crie o pull request, não o aprove em seguida**
 
